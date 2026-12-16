@@ -1,4 +1,4 @@
-"""Wardly admission register. All dates follow the hospital's clock (IST)."""
+
 import json
 import os
 import sqlite3

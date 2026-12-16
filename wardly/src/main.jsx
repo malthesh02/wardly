@@ -278,7 +278,7 @@ function App() {
             <CalendarDays />
             {formatDate(today())}
           </span>
-          <span className="demo">Demo · Fictional data only</span>
+          <span className="demo">DATA</span>
         </div>
       </header>
       <main className="wrap">
