@@ -1,0 +1,21 @@
+{
+  "gender": ["Female", "Male", "Other"],
+  "ward": ["General", "Private", "ICU", "Pediatric", "Surgical"],
+  "department": [
+    "Cardiology",
+    "Neurology",
+    "Orthopedics",
+    "Pediatrics",
+    "General Medicine",
+    "General Surgery"
+  ],
+  "doctor": [
+    "Dr. Meera Rao",
+    "Dr. Arjun Patel",
+    "Dr. Sneha Iyer",
+    "Dr. Ravi Kumar",
+    "Dr. Nisha Shah",
+    "Dr. Kabir Khan"
+  ],
+  "status": ["Admitted", "Discharged"]
+}
